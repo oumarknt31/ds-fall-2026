@@ -1,0 +1,17 @@
+[  108733ms] [WARNING] Unrecognized feature: 'ambient-light-sensor'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[  108734ms] [WARNING] Unrecognized feature: 'battery'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[  108734ms] [WARNING] Unrecognized feature: 'document-domain'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[  108734ms] [WARNING] Unrecognized feature: 'layout-animations'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[  108734ms] [WARNING] Unrecognized feature: 'legacy-image-formats'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[  108734ms] [WARNING] Unrecognized feature: 'oversized-images'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[  108734ms] [WARNING] Unrecognized feature: 'vr'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[  108734ms] [WARNING] Unrecognized feature: 'wake-lock'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[  108739ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:1
+[  112028ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:1
+[  120169ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:1
+[  128325ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:1
+[  131083ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:1
+[  368455ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:1
+[  603698ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:1
+[  608121ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:1
+[  611097ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:1

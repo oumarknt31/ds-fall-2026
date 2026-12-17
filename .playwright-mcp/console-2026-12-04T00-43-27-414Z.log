@@ -1,0 +1,10 @@
+[     603ms] [ERROR] Ignoring duplicate Content-Security-Policy directive 'child-src'. @ https://ows01.hireright.com/applicant_center2/mvc_controller?event=temporary_entry_point&create=true&referrer=email:1
+[     707ms] [ERROR] Ignoring duplicate Content-Security-Policy directive 'child-src'. @ about:blank:1
+[     708ms] [ERROR] Ignoring duplicate Content-Security-Policy directive 'child-src'. @ about:blank:1
+[   50105ms] [ERROR] Ignoring duplicate Content-Security-Policy directive 'child-src'. @ https://ows01.hireright.com/applicant_center2/mvc_controller?event=temporary_entry_point&create=true&referrer=email:1
+[   50137ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://ows01.hireright.com/applicant_center2/mvc_controller?event=temporary_entry_point&create=true&referrer=email:1
+[  101596ms] [ERROR] Ignoring duplicate Content-Security-Policy directive 'child-src'. @ https://ows01.hireright.com/applicant_center2/0.do:1
+[  104182ms] [ERROR] Ignoring duplicate Content-Security-Policy directive 'child-src'. @ about:blank:1
+[  104182ms] [ERROR] Ignoring duplicate Content-Security-Policy directive 'child-src'. @ about:blank:1
+[  104209ms] [ERROR] Ignoring duplicate Content-Security-Policy directive 'child-src'. @ about:blank:1
+[  104210ms] [ERROR] Ignoring duplicate Content-Security-Policy directive 'child-src'. @ about:blank:1

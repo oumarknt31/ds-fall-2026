@@ -1,0 +1,13 @@
+[ 4657146ms] [WARNING] WebSocket onclose: code=1006 (abnormal closure), reason="(no close reason)", wasClean=false, state=CONNECTED @ http://localhost:8501/static/js/index.DormvYxC.js:35
+[ 7034755ms] [WARNING] WebSocket onclose: code=1006 (abnormal closure), reason="(no close reason)", wasClean=false, state=CONNECTED @ http://localhost:8501/static/js/index.DormvYxC.js:35
+[13028025ms] [WARNING] Unrecognized feature: 'ambient-light-sensor'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[13028025ms] [WARNING] Unrecognized feature: 'battery'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[13028025ms] [WARNING] Unrecognized feature: 'document-domain'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[13028025ms] [WARNING] Unrecognized feature: 'layout-animations'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[13028025ms] [WARNING] Unrecognized feature: 'legacy-image-formats'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[13028025ms] [WARNING] Unrecognized feature: 'oversized-images'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[13028025ms] [WARNING] Unrecognized feature: 'vr'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[13028025ms] [WARNING] Unrecognized feature: 'wake-lock'. @ http://localhost:8501/static/js/react-dom.Dzbslgj4.js:1
+[13028031ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:1
+[13096186ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:1
+[13100299ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:1

@@ -1,0 +1,34 @@
+[   68434ms] [ERROR] Executing inline event handler violates the following Content Security Policy directive 'script-src 'nonce-ofr4kVjPtnTWZ8KdRKZq4g' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:'. Note that 'unsafe-inline' is ignored if either a hash or nonce value is present in the source list. The action has been blocked. @ https://www.google.com/search?q=supabase&oq=supabase&gs_lcrp=EgZjaHJvbWUqDQgAEAAY4wIYsQMYgAQyDQgAEAAY4wIYsQMYgAQyEAgBEC4YxwEYsQMY0QMYgAQyCggCEAAYsQMYgAQyCggDEAAYsQMYgAQyDQgEEAAYgwEYsQMYgAQyBwgFEAAYgAQyBwgGEAAYgAQyBggHEAUYQNIBCDI0NDNqMGo3qAIHsAIB8QUVmmoLwvHlSvEFFZpqC8Lx5Uo&sourceid=chrome&source=chrome.ob&ie=UTF-8:1
+[   71233ms] [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('https://www.google.com'). @ https://www.youtube.com/s/player/b58da433/www-widgetapi.vflset/www-widgetapi.js:164
+[   72283ms] [WARNING] Unrecognized feature: 'attribution-reporting'. @ https://www.google.com/search?q=supabase&oq=supaba&gs_lcrp=EgZjaHJvbWUqDQgAEAAY4wIYsQMYgAQyDQgAEAAY4wIYsQMYgAQyEAgBEC4YxwEYsQMY0QMYgAQyBggCEEUYOTIKCAMQABixAxiABDIKCAQQABixAxiABDINCAUQABiDARixAxiABDIHCAYQABiABDIGCAcQBRhAqAIHsAIB8QUVmmoLwvHlSvEFFZpqC8Lx5Uo&sourceid=chrome&source=chrome.ob&ie=UTF-8:41
+[   72286ms] [WARNING] Unrecognized feature: 'attribution-reporting'. @ https://www.google.com/search?q=supabase&oq=supaba&gs_lcrp=EgZjaHJvbWUqDQgAEAAY4wIYsQMYgAQyDQgAEAAY4wIYsQMYgAQyEAgBEC4YxwEYsQMY0QMYgAQyBggCEEUYOTIKCAMQABixAxiABDIKCAQQABixAxiABDINCAUQABiDARixAxiABDIHCAYQABiABDIGCAcQBRhAqAIHsAIB8QUVmmoLwvHlSvEFFZpqC8Lx5Uo&sourceid=chrome&source=chrome.ob&ie=UTF-8:41
+[ 2165020ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://ph.supabase.com/api/surveys/?token=phc_q2wUqNSr9AsKvH56PBbg9RX5dGKypQZi1gxk3cuSXJ5&_=1796333189582:1
+[ 3891413ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://supabase.com/dashboard/api/status-page:1
+[ 3891423ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://auth.supabase.io/auth/v1/token?grant_type=refresh_token:1
+[ 4237659ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://supabase.com/dashboard/api/status-page:1
+[ 4304737ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://supabase.com/dashboard/api/status-page:1
+[ 4328689ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://supabase.com/dashboard/api/status-page:1
+[ 4350396ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://supabase.com/dashboard/api/status-page:1
+[ 5393942ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://ph.supabase.com/api/surveys/?token=phc_q2wUqNSr9AsKvH56PBbg9RX5dGKypQZi1gxk3cuSXJ5&_=1796336418767:1
+[ 6021002ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://ph.supabase.com/api/surveys/?token=phc_q2wUqNSr9AsKvH56PBbg9RX5dGKypQZi1gxk3cuSXJ5&_=1796337045660:1
+[11401649ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://ph.supabase.com/api/surveys/?token=phc_q2wUqNSr9AsKvH56PBbg9RX5dGKypQZi1gxk3cuSXJ5&_=1796342426323:1
+[11753156ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://ph.supabase.com/api/surveys/?token=phc_q2wUqNSr9AsKvH56PBbg9RX5dGKypQZi1gxk3cuSXJ5&_=1796342777925:1
+[12870088ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://configcat.supabase.com/configuration-files/configcat-proxy/frontend-v2/config_v6.json?sdk=ConfigCat-JS/a-9.5.1&ccetag=W%2F%2274e6cc8602ba0006579b5e6816c2a93d%22:1
+[12870101ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://supabase.com/dashboard/api/status-page:1
+[12960159ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://supabase.com/dashboard/api/status-page:1
+[13174477ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://api.supabase.com/platform/profile/permissions/v2:1
+[13176307ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://api.supabase.com/platform/profile/permissions/v2:1
+[17236716ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://ph.supabase.com/api/surveys/?token=phc_q2wUqNSr9AsKvH56PBbg9RX5dGKypQZi1gxk3cuSXJ5&_=1796348261227:1
+[18846733ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://auth.supabase.io/auth/v1/token?grant_type=refresh_token:1
+[18847637ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://auth.supabase.io/auth/v1/token?grant_type=refresh_token:1
+[18847639ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://ph.supabase.com/api/surveys/?token=phc_q2wUqNSr9AsKvH56PBbg9RX5dGKypQZi1gxk3cuSXJ5&_=1796349872403:1
+[18848061ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://auth.supabase.io/auth/v1/token?grant_type=refresh_token:1
+[18849434ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://auth.supabase.io/auth/v1/token?grant_type=refresh_token:1
+[18851044ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://auth.supabase.io/auth/v1/token?grant_type=refresh_token:1
+[18854270ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://auth.supabase.io/auth/v1/token?grant_type=refresh_token:1
+[18860679ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://auth.supabase.io/auth/v1/token?grant_type=refresh_token:1
+[18873487ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://auth.supabase.io/auth/v1/token?grant_type=refresh_token:1
+[18886790ms] [ERROR] Failed to load resource: net::ERR_ADDRESS_UNREACHABLE @ https://supabase.com/dashboard/api/get-deployment-commit:1
+[18886792ms] [ERROR] Failed to load resource: net::ERR_ADDRESS_UNREACHABLE @ https://supabase.com/dashboard/api/status-page:1
+[18887797ms] [ERROR] Failed to load resource: net::ERR_ADDRESS_UNREACHABLE @ https://supabase.com/dashboard/api/get-deployment-commit:1
+[18887798ms] [ERROR] Failed to load resource: net::ERR_ADDRESS_UNREACHABLE @ https://supabase.com/dashboard/api/status-page:1

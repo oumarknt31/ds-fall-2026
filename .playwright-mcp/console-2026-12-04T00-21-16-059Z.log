@@ -1,0 +1,6 @@
+[     722ms] [ERROR] Ignoring duplicate Content-Security-Policy directive 'child-src'. @ https://ows01.hireright.com/applicant_center2/mvc_controller?event=temporary_entry_point&create=true&referrer=:1
+[     808ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://ows01.hireright.com/applicant_center2/mvc_controller?event=temporary_entry_point&create=true&referrer=:1
+[   93757ms] [ERROR] Ignoring duplicate Content-Security-Policy directive 'child-src'. @ https://ows01.hireright.com/applicant_center2/mvc_controller?event=ac2_show_forgot_password:1
+[   98369ms] [ERROR] Ignoring duplicate Content-Security-Policy directive 'child-src'. @ https://ows01.hireright.com/applicant_center2/mvc_controller?event=ac2_send_sms_key:1
+[  119816ms] [ERROR] Ignoring duplicate Content-Security-Policy directive 'child-src'. @ https://ows01.hireright.com/applicant_center2/mvc_controller?event=ac2_validate_sms_key:1
+[  451318ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://ows01.hireright.com/applicant_center2/mvc_controller:1

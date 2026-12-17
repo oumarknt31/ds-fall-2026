@@ -1,0 +1,1 @@
+[     517ms] [ERROR] Ignoring duplicate Content-Security-Policy directive 'child-src'. @ https://ows01.hireright.com/applicant_center2/mvc_controller?event=temporary_entry_point&create=true&referrer=email:1
